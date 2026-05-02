@@ -1,0 +1,38 @@
+# Environment variables (NEVER commit secrets)
+.env
+.env.*
+
+# Dependencies
+node_modules/
+
+# Database files
+*.db
+*.sqlite
+
+# Logs
+*.log
+logs/
+bg.log
+bg.err.log
+server.log
+server.err.log
+server_debug.log
+array.log
+direct.log
+
+# Debug/utility scripts
+check_data.js
+check_db.js
+list_users.js
+reset_pass.js
+debug_db.js
+test_reg.js
+test_login_api.js
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
